@@ -1,5 +1,7 @@
 # SW_eng · Software Engineering Governance Skill
 
+By Jenx
+
 SW_eng helps app owners apply engineering judgment even when they rely on an AI assistant for the technical work. It guides the assistant through architecture, implementation, debugging, security, and verification. Material changes include a project record so another engineer can find the relevant code, understand why it works that way, and verify or repair it.
 
 ## Try it
