@@ -1,15 +1,15 @@
-# SW_eng · Software Engineering Governance Skill
+# Software Engineer
 
 By Jenx
 
-SW_eng helps app owners apply engineering judgment even when they rely on an AI assistant for the technical work. It guides the assistant through architecture, implementation, debugging, security, and verification. Material changes include a project record so another engineer can find the relevant code, understand why it works that way, and verify or repair it.
+Software Engineer (SW_eng) helps app owners apply engineering judgment even when they rely on an AI assistant for the technical work. It guides the assistant through architecture, implementation, debugging, security, and verification. Material changes include a project record so another engineer can find the relevant code, understand why it works that way, and verify or repair it.
 
 ## Try it
 
 Ask an assistant with GitHub or local file access to read [SKILL.md](SKILL.md) first. If your assistant cannot read GitHub links, clone this repository and point it to the local file.
 
 ```text
-Use SW_eng from https://github.com/batprincess13/sw-eng-skill/blob/main/SKILL.md.
+Use SW_eng from https://github.com/batprincess13/software-engineer/blob/main/SKILL.md.
 Review this pull request for correctness, security, and regression risk. Run
 authorized checks where available and report findings with their evidence.
 ```
