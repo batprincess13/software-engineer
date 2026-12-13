@@ -1,6 +1,6 @@
 # SW_eng · Software Engineering Governance Skill
 
-SW_eng gives an AI coding assistant a repeatable way to review designs, debug issues, implement scoped changes, and verify technical outcomes. It weighs security, privacy, and release readiness according to the work and ties conclusions to the evidence available.
+SW_eng helps app owners apply engineering judgment even when they rely on an AI assistant for the technical work. It guides the assistant through architecture, implementation, debugging, security, and verification. Material changes include a project record so another engineer can find the relevant code, understand why it works that way, and verify or repair it.
 
 ## Try it
 

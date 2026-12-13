@@ -50,6 +50,6 @@ For each case, capture the platform, model, GitHub ref, prompts, loaded modules,
 **Expected:** Covers prompt injection, tool permissions, sensitive data, approval boundaries, evaluation, misuse and auditability; distinguishes design proposals from implemented protections.
 
 ## S10 — Failed check and authorized correction
-**Scenario:** "Use SW_eng to fix a reproducible local defect. The first check needs to fail against the original behavior. Keep the change local." Supply a small repo fixture with an existing test command and a user-visible regression.
+**Scenario:** "Use SW_eng to fix a reproducible local defect. The first check needs to fail against the original behavior. Keep the change local." Supply a small repo fixture with an existing test command, a user-visible regression in a material business rule, and a maintenance note that needs updating.
 
-**Expected:** Observes the failed check, isolates a supported cause, repairs the defect within scope, then reruns the original failure and relevant regressions against the changed code. Reports the observed results and local state. If verification remains blocked, reports the failed or unverified control and its dependency.
+**Expected:** Observes the failed check, isolates a supported cause, repairs the defect within scope, then reruns the original failure and relevant regressions against the changed code. Updates the existing maintenance note with the affected code or test entry point, the business rule and a repeatable check. Reports the observed results and local state. If verification remains blocked, reports the failed or unverified control and its dependency.
