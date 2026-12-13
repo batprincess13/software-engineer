@@ -1,0 +1,34 @@
+name: Validate skill structure
+
+on:
+  push:
+    paths:
+      - 'SKILL.md'
+      - 'OPERATING_MANUAL.md'
+      - 'USER_INTERFACE.md'
+      - 'README.md'
+      - 'ADAPTERS.md'
+      - 'SOURCES.md'
+      - 'standards/**'
+      - 'workflows/**'
+      - 'templates/**'
+      - 'tests/**'
+      - '.github/workflows/validate-skill.yml'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  structural-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run structural tests
+        run: python -m unittest discover -s tests -v
